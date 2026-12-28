@@ -1,22 +1,29 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
 layout: home
 
 hero:
-  name: "Bedrock Contracts"
-  text: "@eth-optimism/contracts-bedrock"
-  tagline: A vitepress site of the contracts bedrock docs
+  name: Bedrock Contracts
+  text: Invariant tests
+  tagline: Explore the properties that Forge and Echidna check in Optimism Bedrock. Follow each invariant to its Solidity test.
   actions:
     - theme: brand
       text: Contracts
       link: /contracts/Bedrock
+    - theme: alt
+      text: How tests are documented
+      link: /contracts/Bedrock#documentation-standard
 
 features:
-  - title: Copy pasta Delightful UX
-    details: Copy pasta Optimistic execution in a locally running VM
-  - title: Copy pasta Optimal DX
-    details: Copy pasta Import solidity files directly into TS.   No more juggling abis
-  - title: Copy pasta Get started fast
-    details: Copy pasta Using EVMts is built on existing tools and intuitive
+  - title: OptimismPortal
+    details: When can a withdrawal be finalized, and what prevents a second finalization?
+    link: /contracts/OptimismPortal
+    linkText: Explore withdrawals
+  - title: ResourceMetering
+    details: See how gas usage changes the base fee and which limits apply from block to block.
+    link: /contracts/ResourceMetering
+    linkText: Check fee bounds
+  - title: AddressAliasing
+    details: Follow an L1 address to its L2 alias and see how the test recovers the original address.
+    link: /contracts/AddressAliasing
+    linkText: Trace an address
 ---
-

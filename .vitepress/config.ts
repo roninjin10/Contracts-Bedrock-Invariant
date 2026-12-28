@@ -7,8 +7,7 @@ import { defineConfig } from 'vitepress'
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
 	title: 'Bedrock Contracts',
-	description: '@evmts/contracts-bedrock',
-	ignoreDeadLinks: [/.+/],
+	description: 'Forge and Echidna invariants for Optimism Bedrock contracts.',
 	// https://vitepress.dev/reference/default-theme-config
 	themeConfig: {
 		nav,
@@ -16,7 +15,7 @@ export default defineConfig({
 		sidebar,
 		socialLinks,
 		editLink: {
-			pattern: 'https://github.com/evmts/evmts-monorepo/edit/main/docs/:path',
+			pattern: 'https://github.com/roninjin10/Contracts-Bedrock-Invariant/edit/main/:path',
 			text: 'Edit this page on GitHub',
 		},
 	},
