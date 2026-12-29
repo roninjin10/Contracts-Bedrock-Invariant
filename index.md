@@ -1,5 +1,7 @@
 ---
 layout: home
+title: Optimism contract invariants
+description: Explore Forge and Echidna checks for Optimism Bedrock contracts, including withdrawal finalization, address aliases and base fee limits.
 
 hero:
   name: Bedrock Contracts
